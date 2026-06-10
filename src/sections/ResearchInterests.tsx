@@ -67,7 +67,7 @@ export function ResearchInterests() {
             </p>
 
             <div className="grid grid-cols-1 sm:grid-cols-2 gap-6">
-              {interests.map((interest, index) => (
+              {interests.map((interest) => (
                 <motion.div
                   key={interest}
                   variants={itemVariants}
